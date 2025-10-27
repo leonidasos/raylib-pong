@@ -1,9 +1,9 @@
 # Raylib C++ Pong. 
-Pong like game in based on Rayli/C++. Using CMake as build system (already includes configuration of raylib). No sound.
+Pong like game based on Rayli/C++. Using CMake as build system (already includes configuration of raylib). No sound.
 Tested in CLion and Visual Studio Code.
 Should compile and work as expected. 
 
-### Standard Configuration, Compilation
+### Standard Configuration, compilation
 `mkdir build`
 
 `cd build`
